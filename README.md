@@ -4,7 +4,7 @@ Personal portfolio website of **S. Sivaraman**, MCA student at SRM Valliammai En
 
 ## 🚀 Live Demo
 
-> Live demo link will be added here after Vercel deployment.
+**Try it live: [https://s-sivaraman-portfolio.vercel.app/](https://s-sivaraman-portfolio.vercel.app/)**
 
 ## About
 
