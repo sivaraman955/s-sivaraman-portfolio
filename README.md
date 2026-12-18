@@ -12,7 +12,7 @@ This portfolio presents my skills, projects, education and certifications:
 
 - **Skills:** Python (Basic), HTML, CSS, JavaScript, SQL, Flask, FastAPI, Node.js, MySQL, MongoDB, Git, GitHub, Docker, VS Code, XAMPP, Power BI
 - **Projects:**
-  - **GramCare AI** — Medical chatbot for rural healthcare (Python, Flask, machine learning)
+  - **GramCare AI** — Medical chatbot for rural healthcare (Python, Flask, machine learning) ([live demo](https://gramcare-ai-basic.onrender.com) · [GitHub](https://github.com/sivaraman955/gramcare-ai-basic))
   - **Web-Based Resume Creator** — Resume builder with live preview, templates and PDF download ([live demo](https://web-based-resume-creator.vercel.app/) · [GitHub](https://github.com/sivaraman955/web-based-resume-creator))
 - **Education:** MCA (2025–Present), SRM Valliammai Engineering College; BCA (2022–2025), Sri Sankara Arts and Science College
 - **Interests:** Artificial Intelligence, Full Stack Development, Learning New Technologies, Video Editing
